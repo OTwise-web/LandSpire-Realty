@@ -4,7 +4,6 @@
 
 :root {
   --primary: hsl(0, 0%, 100%);
-  /* --primary: hsl(0, 0%, 0%); */
   --secondary: #325aba;
   --secondary-light: #4671fe;
   --white: #ffffff;
@@ -506,7 +505,7 @@ ul {
 
 /*PROPERTY SECTION*/
 .property {
- margin-bottom: 100px;
+ margin-bottom: 150px;
 }
 
 .property h2 {
@@ -537,7 +536,7 @@ ul {
 /*CONTACT SECTION*/
 
 .contact {
-  margin-bottom: 100px;
+  margin-bottom: 150px;
 }
 
 .contact-container {
@@ -844,7 +843,7 @@ footer {
 
   /* BRAND VIDEO */
   .brand-section {
-    margin-top: 50px;
+    margin-top: 150px;
   }
 
   .video-container video {
@@ -855,7 +854,8 @@ footer {
 
   /* STATS */
   .stats {
-    margin-bottom: 50px;
+    margin-top: 150px;
+    margin-bottom: 150px;
   }
 
   .stats-container {
@@ -869,7 +869,7 @@ footer {
 
   /* ABOUT */
   .about {
-   margin-bottom: 50px;
+   margin-bottom: 150px;
   }
 
   .about-container {
